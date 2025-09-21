@@ -1,0 +1,15 @@
+d:\NQueens\bin\Debug\net7.0\NQueens.exe
+D:\NQueens\bin\Debug\net7.0\NQueens.deps.json
+D:\NQueens\bin\Debug\net7.0\NQueens.runtimeconfig.json
+d:\NQueens\bin\Debug\net7.0\NQueens.dll
+d:\NQueens\bin\Debug\net7.0\NQueens.pdb
+d:\NQueens\obj\Debug\net7.0\NQueens.csproj.AssemblyReference.cache
+d:\NQueens\obj\Debug\net7.0\NQueens.GeneratedMSBuildEditorConfig.editorconfig
+d:\NQueens\obj\Debug\net7.0\NQueens.AssemblyInfoInputs.cache
+d:\NQueens\obj\Debug\net7.0\NQueens.AssemblyInfo.cs
+d:\NQueens\obj\Debug\net7.0\NQueens.csproj.CoreCompileInputs.cache
+d:\NQueens\obj\Debug\net7.0\NQueens.dll
+d:\NQueens\obj\Debug\net7.0\refint\NQueens.dll
+d:\NQueens\obj\Debug\net7.0\NQueens.pdb
+D:\NQueens\obj\Debug\net7.0\NQueens.genruntimeconfig.cache
+D:\NQueens\obj\Debug\net7.0\ref\NQueens.dll
